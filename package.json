@@ -1,0 +1,15 @@
+{
+  "name": "linkedin-playwright",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install-deps": "npm install playwright",
+    "launch-linkedin": "node ./launch-linkedin.js",
+    "open-linkedin": "npx playwright open https://www.linkedin.com --browser=chromium",
+    "post-linkedin": "node ./post-linkedin.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}
